@@ -58,3 +58,4 @@
 - [Libasse Laye Sylla](https://github.com/libsss01)
 - [tadanobutubutu](https://github.com/tadanobutubutu)
 - [Mohammad Arbaz](https://github.com/arbaz-builds)
+- [Seydina Limamou Laye Yade](https://github.com/seydinalimamoulayeyade)
